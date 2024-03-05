@@ -1,1 +1,1 @@
-Welcome to the Snakes-And-Ladders-Online wiki!
+# Snakes-And-Ladders-Online Documentation
